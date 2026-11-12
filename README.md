@@ -10,7 +10,6 @@
 - 🛠️ I also fix, upgrade and finish apps other developers started
 
 **Selected work**
-- [DigitalTenant](https://gmurtaza.web.app/work/digitaltenant): US property apps for tenants, landlords and service pros
 - [AR Delivero](https://gmurtaza.web.app/work/ar-delivero): food ordering and delivery app, 10,000+ downloads on Google Play
 - [Taxi2Cardiff](https://gmurtaza.web.app/work/taxi2cardiff): a 2019 taxi app upgraded and relaunched instead of rebuilt
 - [QSMate](https://gmurtaza.web.app/work/qs-mate): AI estimating web app for UK builders
