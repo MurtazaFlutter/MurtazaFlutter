@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Ghullam Murtaza. Flutter developer / Android &amp; iOS / React &amp; Node.js.">
+  <img src="assets/hero.svg" width="100%" alt="Ghulam Murtaza. Flutter developer / Android &amp; iOS / React &amp; Node.js.">
 </p>
 
 <p align="center">
