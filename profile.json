@@ -1,0 +1,97 @@
+{
+  "username": "MurtazaFlutter",
+  "name": "Ghullam Murtaza",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Flutter developer",
+    "Android & iOS",
+    "React & Node.js"
+  ],
+  "chips": [
+    "@MurtazaFlutter",
+    "10+ apps shipped"
+  ],
+  "headlines": [
+    "Flutter apps for iPhone and Android.",
+    "React web apps and Node.js backends.",
+    "I also fix and finish apps others started."
+  ],
+  "about": "I turn an idea into a live iPhone, Android and web app, and I fix apps that other developers left stuck. 10+ apps shipped for clients in the UK, US and Pakistan.",
+  "links": [
+    {
+      "kind": "website",
+      "label": "Website",
+      "handle": "gmurtaza.web.app",
+      "url": "https://gmurtaza.web.app"
+    },
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/ghullam-murtaza",
+      "url": "https://www.linkedin.com/in/ghullam-murtaza/"
+    },
+    {
+      "kind": "website",
+      "label": "Live demos",
+      "handle": "/demos",
+      "url": "https://gmurtaza.web.app/demos"
+    },
+    {
+      "kind": "website",
+      "label": "App guides",
+      "handle": "/guides",
+      "url": "https://gmurtaza.web.app/guides"
+    }
+  ],
+  "work_subtitle": "case studies on my site",
+  "projects": [
+    {
+      "repo": "AR Delivero",
+      "url": "https://gmurtaza.web.app/work/ar-delivero",
+      "description": "Food, grocery, pharmacy and parcel delivery with live tracking. 10,000+ installs.",
+      "language": "Flutter",
+      "language_color": "#00B4AB"
+    },
+    {
+      "repo": "Taxi2Cardiff",
+      "url": "https://gmurtaza.web.app/work/taxi2cardiff",
+      "description": "A 2019 driver app rescued: upgraded, redesigned, push and location fixed.",
+      "language": "Flutter",
+      "language_color": "#00B4AB"
+    },
+    {
+      "repo": "QSMate",
+      "url": "https://gmurtaza.web.app/work/qs-mate",
+      "description": "AI estimates and invoices for UK builders in about 60 seconds.",
+      "language": "React + Node.js",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "Sindh Solar",
+      "url": "https://gmurtaza.web.app/work/sindh-solar",
+      "description": "Offline-first field app for a Government of Sindh solar programme.",
+      "language": "Flutter",
+      "language_color": "#00B4AB"
+    }
+  ],
+  "tools": [
+    "flutter",
+    "dart",
+    "kotlin",
+    "swift",
+    "react",
+    "ts",
+    "nodejs",
+    "express",
+    "mongodb",
+    "firebase",
+    "sqlite",
+    "vercel",
+    "sentry",
+    "androidstudio",
+    "vscode",
+    "figma",
+    "git",
+    "github"
+  ]
+}
