@@ -69,7 +69,7 @@ B. Telecommunication (CS major), University of Sindh, 2018 to 2022. Flutter & Da
 |---|---|
 | Mobile | Flutter, Dart, Android, iOS, Kotlin and Swift basics, platform channels, home-screen widgets |
 | Architecture | BLoC / Cubit, Riverpod, GetX, MVVM, Clean Architecture, get_it, go_router |
-| Web and backend | React, TypeScript, Node.js, Express, MongoDB, REST, Cloud Functions, Vercel, Render |
+| Web and backend | React, TypeScript, Node.js, Express, Python, FastAPI, Django, MongoDB, REST, Cloud Functions, Vercel, Render |
 | Firebase | Auth, Firestore, Storage, Messaging, Remote Config, Crashlytics, Analytics |
 | Integrations | Stripe, RevenueCat, Plaid, Google Maps, Pusher, Socket.IO, SQLite, QR and barcode, PDF, deep links, Claude AI |
 | Quality and release | Unit, widget, integration and Patrol tests, Codemagic, Sentry, App Store and Google Play launch |
