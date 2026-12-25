@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Ghulam Murtaza. Mobile apps / Web apps / Backend &amp; API services.">
+  <img src="assets/hero-v2.svg" width="100%" alt="Ghulam Murtaza. Mobile apps / Web apps / Backend &amp; API services.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Flutter apps for iPhone and Android. Web apps, Node.js and Python backends. I also fix and finish apps others started. I turn an idea into a live iPhone, Android and web app, and I fix apps that other developers left stuck. 10+ apps shipped for clients in the UK, US and Pakistan.">
+  <img src="assets/about-v2.svg" width="100%" alt="Flutter apps for iPhone and Android. Web apps, Node.js and Python backends. I also fix and finish apps others started. I turn an idea into a live iPhone, Android and web app, and I fix apps that other developers left stuck. 10+ apps shipped for clients in the UK, US and Pakistan.">
 </p>
 
 <p align="center">
